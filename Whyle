@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+#define PI 3.1416
+int main ()
+{
+    // declara variables 
+
+    float radio, perimetro;
+    scanf("%f", &radio);
+    perimetro = 2 * radio * PI;
+    printf( "\n El perimetro es: %1.2f", perimetro);
+
+    return 0;
+
+}

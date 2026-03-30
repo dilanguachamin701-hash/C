@@ -1,0 +1,35 @@
+#include <stdio.h>
+
+int main() {
+    int inicio, fin, incremento;
+
+    // Solicitar datos al usuario
+    printf("Ingrese el numero inicial: ");
+    scanf("%d", &inicio);
+
+    printf("Ingrese el numero final: ");
+    scanf("%d", &fin);
+
+    printf("Ingrese el valor de incremento: ");
+    scanf("%d", &incremento);
+
+    // Validación básica
+    if (incremento == 0) {
+        printf("El incremento no puede ser 0.\n");
+        return 0;
+    }
+
+    // Estructura for
+    if (inicio <= fin) {
+        for (int i = inicio; i <= fin; i += incremento) {
+            printf("%d\n", i);
+        }
+    } else {
+        // Caso cuando el inicio es mayor que el final
+        for (int i = inicio; i >= fin; i += incremento) {
+            printf("%d\n", i);
+        }
+    }
+
+    return 0;
+}

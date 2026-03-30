@@ -1,0 +1,54 @@
+#include <stdio.h>
+
+int main()
+{
+    int op, edad;
+    float not1, not2, not3, promedio;
+    char genero[100]; // [100] es el maximo de caracteres que contiene la variable genero.
+
+    printf("\n Menu \n");
+    printf("1.- Ingresar Edad:  \n");
+    printf("2.- Ingresar Genero: \n");
+    printf("3.- Promedios \n");
+
+    scanf ("%i", &op);
+    switch (op)
+    {
+         case 1:
+                printf("\n Ingrese la edad: \n");
+                scanf("%i", &edad);
+
+                if (edad !=18)// != significa diferente
+                 {
+                    printf("\nNo cumple con la condicion");
+                 }
+                 else printf ("\n Felicitaciones"); // si solo hay una condicion no se utiliza corchete
+
+        break;
+
+        case 2:
+            printf("\nIngrese el genero: ");
+            scanf(" %c", &genero);
+            printf("\nEl genero es: %c", genero);
+            
+        break;
+   
+        case 3:
+            printf("\nIngrese la nota 1: ");
+            scanf("%f", &not1);
+            printf("\n Ingrese la nota 2: ");
+            scanf("%f", &not2);
+            printf("\nIngrese la nota 3: ");
+            scanf("%f", &not3);
+
+            promedio = (not1 + not2 + not3) / 3;
+
+            printf("\nEl promedio es: %2f", promedio);
+
+        break;
+    
+    default:
+           printf("\n Opcion no existe");
+        break;
+    }
+}
