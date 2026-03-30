@@ -19,7 +19,7 @@ int main() {
         return 0;
     }
 
-    // Estructura for
+    // Estructura fo
     if (inicio <= fin) {
         for (int i = inicio; i <= fin; i += incremento) {
             printf("%d\n", i);
